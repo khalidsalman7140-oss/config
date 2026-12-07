@@ -1,0 +1,16 @@
+{
+  "owner": "Eng. Khaled Salman",
+  "copyright": "Copyright (c) 2027 Khaled Salman. All rights reserved. Contact: 783701365",
+  "camera_index": 0,
+  "target_fps": 60,
+  "quality_levels": {
+    "low": 1000,
+    "medium": 3000,
+    "high": 8000,
+    "ultra": 15000
+  },
+  "auto_quality": true,
+  "language": "ar",
+  "sound_enabled": true,
+  "voice_enabled": true
+}

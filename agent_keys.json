@@ -1,0 +1,5 @@
+{
+  "note": "Fernet-encrypted keys storage. Run: python core/agent_core.py --init-keys  then edit via agent. Copyright (c) 2027 Khaled Salman.",
+  "encrypted": false,
+  "payload": ""
+}
